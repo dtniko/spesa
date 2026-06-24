@@ -1,0 +1,411 @@
+[2026-06-08 09:46:24] SpesaSmart sync avviato
+[2026-06-08 09:46:24] Città: Bolzano (ID 691)
+[2026-06-08 09:46:24] ────────────────────────────────────────────────────────────
+[2026-06-08 09:46:24] Bolzano (ID 691)
+[2026-06-08 09:46:24]   400 store da sincronizzare
+[2026-06-08 09:46:24]   [1/400] 101 CAFFE                                     1600 offerte
+[2026-06-08 09:46:24]   [2/400] 9 Once                                        1598 offerte
+[2026-06-08 09:46:24]   [3/400] AGRICENTER DI SPITALER SRL                    1490 offerte
+[2026-06-08 09:46:42]   [4/400] ALPIN SRL                                     1600 offerte
+[2026-06-08 09:47:02]   [5/400] ANESI SRL                                     1600 offerte
+[2026-06-08 09:47:18]   [6/400] ARREDO BENE                                   1600 offerte
+[2026-06-08 09:47:35]   [7/400] ARREDOBENE                                    1600 offerte
+[2026-06-08 09:47:53]   [8/400] ARREDOGROUP                                   1600 offerte
+[2026-06-08 09:48:12]   [9/400] ATHLETES WORLD                                1600 offerte
+[2026-06-08 09:48:12]   [10/400] ATOLLO UNO                                    1476 offerte
+[2026-06-08 09:48:12]   [11/400] AUTO IKARO SRL                                1583 offerte
+[2026-06-08 09:48:29]   [12/400] AUTOBAI DELLA GIMUR S.P.A.                    1600 offerte
+[2026-06-08 09:48:47]   [13/400] AUTOCITY S.P.A.                               1600 offerte
+[2026-06-08 09:48:47]   [14/400] AUTOCITY SPA                                  1600 offerte
+[2026-06-08 09:49:07]   [15/400] AUTOCITY SPA                                  1600 offerte
+[2026-06-08 09:49:25]   [16/400] Acqua e Sapone                                1600 offerte
+[2026-06-08 09:50:09]   [17/400] Aldi                                          [ERRORE] Richiesta API fallita (HTTP 200): Operation timed out after 30002 milliseconds with 46695 bytes received
+[2026-06-08 09:50:29]   [18/400] Aldi Bolzano                                  1600 offerte
+[2026-06-08 09:50:47]   [19/400] Aldi Brunico                                  1600 offerte
+[2026-06-08 09:51:05]   [20/400] Alfa Romeo                                    1600 offerte
+[2026-06-08 09:51:23]   [21/400] Alfa Romeo                                    1600 offerte
+[2026-06-08 09:51:42]   [22/400] Antony Morato                                 1600 offerte
+[2026-06-08 09:52:00]   [23/400] Arcaplanet                                    1600 offerte
+[2026-06-08 09:52:17]   [24/400] Atelier Emé Bolzano                          1600 offerte
+[2026-06-08 09:52:34]   [25/400] Audi                                          1600 offerte
+[2026-06-08 09:52:52]   [26/400] Audi                                          1600 offerte
+[2026-06-08 09:53:11]   [27/400] Autoindustriale                               1600 offerte
+[2026-06-08 09:53:29]   [28/400] Autozen Service - Centro Assistenza Autorizza 1600 offerte
+[2026-06-08 09:53:46]   [29/400] BARCHETTI2 SPA                                1600 offerte
+[2026-06-08 09:54:03]   [30/400] BAUCENTER SNC                                 1600 offerte
+[2026-06-08 09:54:21]   [31/400] BELLESSERE BEAUTY NAILS & TATTOO            1600 offerte
+[2026-06-08 09:54:40]   [32/400] BIOUTIFUL SAS di Razmjoo Nejad Azaden &C      1600 offerte
+[2026-06-08 09:54:40]   [33/400] BLAAS S.N.C.DI BLAAS THOMAS & C.              1595 offerte
+[2026-06-08 09:54:59]   [34/400] BLOCCO88 SRL -                                1600 offerte
+[2026-06-08 09:55:17]   [35/400] BOLZANO - NEW CENTRUM                         1600 offerte
+[2026-06-08 09:55:36]   [36/400] BOLZANO CCLE TWENTY                           1600 offerte
+[2026-06-08 09:55:55]   [37/400] BOLZANO VIA MUSEO 5/7                         1600 offerte
+[2026-06-08 09:55:55]   [38/400] BONINSEGNA S.R.L.                             1600 offerte
+[2026-06-08 09:56:14]   [39/400] BOUTIQUE BIBAS                                1600 offerte
+[2026-06-08 09:56:14]   [40/400] BOUTIQUE LACOSTE                              1600 offerte
+[2026-06-08 09:56:34]   [41/400] BRESSANONE VIA PORTICI 8/A                    1600 offerte
+[2026-06-08 09:56:53]   [42/400] Baby Bump                                     1600 offerte
+[2026-06-08 09:56:53]   [43/400] Barchetti Spa                                 1564 offerte
+[2026-06-08 09:56:53]   [44/400] Bata                                          1588 offerte
+[2026-06-08 09:56:53]   [45/400] Bata                                          1600 offerte
+[2026-06-08 09:57:12]   [46/400] Beauty Charme                                 1600 offerte
+[2026-06-08 09:57:30]   [47/400] Bike Shop Engl                                1600 offerte
+[2026-06-08 09:57:49]   [48/400] Bmw                                           1600 offerte
+[2026-06-08 09:57:49]   [49/400] Boggi                                         1600 offerte
+[2026-06-08 09:58:08]   [50/400] Bolzano                                       1600 offerte
+[2026-06-08 09:58:26]   [51/400] Bolzano Twenty                                1600 offerte
+[2026-06-08 09:58:46]   [52/400] Bottega Verde                                 1600 offerte
+[2026-06-08 09:58:46]   [53/400] Botteghe del Mondo- Altromercato              1600 offerte
+[2026-06-08 09:58:46]   [54/400] Botteghe del Mondo- Altromercato              1595 offerte
+[2026-06-08 09:58:46]   [55/400] Botteghe del Mondo- Altromercato              1600 offerte
+[2026-06-08 09:58:46]   [56/400] Bricocenter                                   1548 offerte
+[2026-06-08 09:58:46]   [57/400] CALZEDONIA                                    1533 offerte
+[2026-06-08 09:59:03]   [58/400] CARTOTOYS DI VINANTE DANIELE  & C. S.A.S.     1600 offerte
+[2026-06-08 09:59:23]   [59/400] CBS F.LLI STRAUDI SOA                         1600 offerte
+[2026-06-08 09:59:42]   [60/400] CENTRO COMMERCIALE 'TWENTY'                   1600 offerte
+[2026-06-08 10:00:00]   [61/400] CENTRO ESCLUSIVO PERMAFLEX                    1600 offerte
+[2026-06-08 10:00:23]   [62/400] CIESSE INSTALLAZIONI DI CASAGRANDE GIANCARLO  1600 offerte
+[2026-06-08 10:00:41]   [63/400] CVG – Bolzano                               1600 offerte
+[2026-06-08 10:01:02]   [64/400] Caffitaly Shop Bolzano                        1600 offerte
+[2026-06-08 10:01:21]   [65/400] Caffitaly Shop Merano                         1600 offerte
+[2026-06-08 10:01:42]   [66/400] Calzedonia                                    1600 offerte
+[2026-06-08 10:01:59]   [67/400] Calzedonia                                    1600 offerte
+[2026-06-08 10:02:18]   [68/400] Camicissima                                   1600 offerte
+[2026-06-08 10:02:35]   [69/400] Carpisa                                       1600 offerte
+[2026-06-08 10:02:55]   [70/400] Carrera Store - Bolzano                       1600 offerte
+[2026-06-08 10:03:15]   [71/400] Celio                                         1600 offerte
+[2026-06-08 10:03:33]   [72/400] Centro Commerciale Twenty                     1600 offerte
+[2026-06-08 10:03:33]   [73/400] Centro Tim                                    1512 offerte
+[2026-06-08 10:03:33]   [74/400] Centro Tim                                    1595 offerte
+[2026-06-08 10:03:33]   [75/400] Centro Tim                                    1548 offerte
+[2026-06-08 10:03:51]   [76/400] Chicco                                        1600 offerte
+[2026-06-08 10:04:09]   [77/400] Coccinelle                                    1600 offerte
+[2026-06-08 10:04:31]   [78/400] Conad                                         1600 offerte
+[2026-06-08 10:04:50]   [79/400] Conad City                                    1600 offerte
+[2026-06-08 10:05:09]   [80/400] Conbipel                                      1600 offerte
+[2026-06-08 10:05:09]   [81/400] Concessionaria                                1576 offerte
+[2026-06-08 10:05:26]   [82/400] Concessionario BRASOLIN AUTO                  1600 offerte
+[2026-06-08 10:05:26]   [83/400] Concessionario VW Autobrenner                 1514 offerte
+[2026-06-08 10:05:26]   [84/400] Concessionario Volvo Autocity                 1492 offerte
+[2026-06-08 10:06:06]   [85/400] Coop                                          [ERRORE] Richiesta API fallita (HTTP 200): Operation timed out after 30000 milliseconds with 54595 bytes received
+[2026-06-08 10:06:25]   [86/400] D.G. Srl - Presso Centro Commerciale Twenty B 1600 offerte
+[2026-06-08 10:06:43]   [87/400] DM Drogherie Markt                            1600 offerte
+[2026-06-08 10:07:01]   [88/400] DM Drogherie Markt                            1600 offerte
+[2026-06-08 10:07:01]   [89/400] DOGAT                                         1576 offerte
+[2026-06-08 10:07:19]   [90/400] DPiù                                         1600 offerte
+[2026-06-08 10:07:37]   [91/400] Decathlon                                     1600 offerte
+[2026-06-08 10:07:53]   [92/400] Deichmann Bolzano                             1600 offerte
+[2026-06-08 10:08:12]   [93/400] Denny Rose Bolzano                            1600 offerte
+[2026-06-08 10:08:29]   [94/400] Desigual store di bolzano                     1600 offerte
+[2026-06-08 10:08:47]   [95/400] Desigual store di bolzano                     1600 offerte
+[2026-06-08 10:08:47]   [96/400] Despar                                        1586 offerte
+[2026-06-08 10:09:07]   [97/400] Despar                                        1600 offerte
+[2026-06-08 10:09:07]   [98/400] Despar                                        1583 offerte
+[2026-06-08 10:09:07]   [99/400] Despar                                        1509 offerte
+[2026-06-08 10:09:07]   [100/400] Despar                                        1584 offerte
+[2026-06-08 10:09:07]   [101/400] Despar                                        1562 offerte
+[2026-06-08 10:09:07]   [102/400] Despar                                        1476 offerte
+[2026-06-08 10:09:07]   [103/400] Despar                                        1586 offerte
+[2026-06-08 10:09:07]   [104/400] Despar                                        1600 offerte
+[2026-06-08 10:09:07]   [105/400] Despar                                        1517 offerte
+[2026-06-08 10:09:07]   [106/400] Despar                                        1581 offerte
+[2026-06-08 10:09:07]   [107/400] Despar                                        1588 offerte
+[2026-06-08 10:09:25]   [108/400] Despar                                        1600 offerte
+[2026-06-08 10:09:25]   [109/400] Despar                                        1581 offerte
+[2026-06-08 10:09:44]   [110/400] Dmail di Bolzano                              1600 offerte
+[2026-06-08 10:10:03]   [111/400] Dorelan                                       1600 offerte
+[2026-06-08 10:10:03]   [112/400] ELECTRONIC SERVICE                            1600 offerte
+[2026-06-08 10:10:22]   [113/400] ELENA MIRÒ - FOR.ME                          1600 offerte
+[2026-06-08 10:10:41]   [114/400] ETREBELLE - LA BOTTEGA DELLA SALUTE           1600 offerte
+[2026-06-08 10:10:41]   [115/400] Edizioni Paoline                              1586 offerte
+[2026-06-08 10:11:00]   [116/400] Electric bike center di Pasquale Perrone      1600 offerte
+[2026-06-08 10:11:00]   [117/400] Eurobrico di Bolzano                          1588 offerte
+[2026-06-08 10:11:17]   [118/400] Eurospar                                      1600 offerte
+[2026-06-08 10:11:34]   [119/400] Eurospar                                      1600 offerte
+[2026-06-08 10:11:34]   [120/400] Eurospar "Aspiag Serice S.r.l."               1586 offerte
+[2026-06-08 10:11:34]   [121/400] Eurospar "Aspiag Service S.r.l."              1598 offerte
+[2026-06-08 10:11:34]   [122/400] Eurospar "Aspiag Service S.r.l."              1600 offerte
+[2026-06-08 10:11:34]   [123/400] Eurospar "Aspiag Service S.r.l."              1593 offerte
+[2026-06-08 10:11:53]   [124/400] Eurospin                                      1600 offerte
+[2026-06-08 10:12:12]   [125/400] Eurospin di Bolzano - Bozen                   1600 offerte
+[2026-06-08 10:12:30]   [126/400] FASTWEB Store                                 1600 offerte
+[2026-06-08 10:12:30]   [127/400] FOGATO FORTUNATO                              1548 offerte
+[2026-06-08 10:12:47]   [128/400] FURLA SHOP                                    1600 offerte
+[2026-06-08 10:13:03]   [129/400] Famiglia Cooperativa Coop                     1600 offerte
+[2026-06-08 10:13:23]   [130/400] Fdt Group - Pineta di laives                  1600 offerte
+[2026-06-08 10:13:23]   [131/400] Fergi                                         1504 offerte
+[2026-06-08 10:13:41]   [132/400] Fiat                                          1600 offerte
+[2026-06-08 10:14:06]   [133/400] Foot Locker                                   1600 offerte
+[2026-06-08 10:14:24]   [134/400] Ford                                          1600 offerte
+[2026-06-08 10:14:41]   [135/400] Ford                                          1600 offerte
+[2026-06-08 10:15:00]   [136/400] GASPARINI E MICHELOTTI S.r.l.                 1600 offerte
+[2026-06-08 10:15:20]   [137/400] GRAF                                          1600 offerte
+[2026-06-08 10:15:20]   [138/400] Gamestop                                      1533 offerte
+[2026-06-08 10:15:38]   [139/400] Garofalo Pesca Sport                          1600 offerte
+[2026-06-08 10:15:55]   [140/400] Geox                                          1600 offerte
+[2026-06-08 10:16:15]   [141/400] Geox                                          1600 offerte
+[2026-06-08 10:16:33]   [142/400] GrandVision                                   1600 offerte
+[2026-06-08 10:16:52]   [143/400] Gsk                                           1600 offerte
+[2026-06-08 10:17:09]   [144/400] Gutweniger Giocattoli                         1600 offerte
+[2026-06-08 10:17:28]   [145/400] H&M                                           1600 offerte
+[2026-06-08 10:17:46]   [146/400] H&M                                           1600 offerte
+[2026-06-08 10:17:46]   [147/400] H. KLAMMSTEINER                               1598 offerte
+[2026-06-08 10:17:46]   [148/400] Harmont & Blaine Boutique                     1600 offerte
+[2026-06-08 10:17:46]   [149/400] Hogan                                         1600 offerte
+[2026-06-08 10:18:04]   [150/400] Iliad                                         1600 offerte
+[2026-06-08 10:18:21]   [151/400] Iliad                                         1600 offerte
+[2026-06-08 10:18:39]   [152/400] Iliad Corner                                  1600 offerte
+[2026-06-08 10:18:57]   [153/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:19:16]   [154/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:19:36]   [155/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:19:53]   [156/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:20:12]   [157/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:20:31]   [158/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:20:50]   [159/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:21:07]   [160/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:21:24]   [161/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:21:41]   [162/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:21:59]   [163/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:22:19]   [164/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:22:36]   [165/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:22:54]   [166/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:23:14]   [167/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:23:40]   [168/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:24:02]   [169/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:24:20]   [170/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:24:36]   [171/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:24:54]   [172/400] Iliad Express                                 1600 offerte
+[2026-06-08 10:25:13]   [173/400] Interspar                                     1600 offerte
+[2026-06-08 10:25:30]   [174/400] IperPoli                                      1600 offerte
+[2026-06-08 10:25:48]   [175/400] IperSoap                                      1600 offerte
+[2026-06-08 10:25:48]   [176/400] Iperceramica                                  1476 offerte
+[2026-06-08 10:25:48]   [177/400] JYSK Bolzano                                  1517 offerte
+[2026-06-08 10:26:07]   [178/400] Joli Centro Riscostruzione Unghie			          1600 offerte
+[2026-06-08 10:26:26]   [179/400] KASANOVA BOLZANO                              1600 offerte
+[2026-06-08 10:26:26]   [180/400] KP RACING DI PLATTNER PETER                   1519 offerte
+[2026-06-08 10:26:45]   [181/400] Kasanova                                      1600 offerte
+[2026-06-08 10:27:04]   [182/400] Kasanova                                      1600 offerte
+[2026-06-08 10:27:21]   [183/400] Keys                                          1600 offerte
+[2026-06-08 10:27:38]   [184/400] Keys                                          1600 offerte
+[2026-06-08 10:27:38]   [185/400] Kiko                                          1584 offerte
+[2026-06-08 10:27:54]   [186/400] Kiko                                          1600 offerte
+[2026-06-08 10:27:54]   [187/400] Kleò Bijoux Corner - c/o Oviesse             1519 offerte
+[2026-06-08 10:27:54]   [188/400] Kleò Bijoux Corner - c/o Oviesse             1595 offerte
+[2026-06-08 10:28:12]   [189/400] Koncoop                                       1600 offerte
+[2026-06-08 10:28:12]   [190/400] L'Isola dei Tesori                            1490 offerte
+[2026-06-08 10:28:31]   [191/400] L'Isola dei Tesori                            1600 offerte
+[2026-06-08 10:28:31]   [192/400] LA CULLA S.R.L.                               1586 offerte
+[2026-06-08 10:28:31]   [193/400] LA CULLA SRL                                  1584 offerte
+[2026-06-08 10:28:31]   [194/400] LA RETTIFICA ALTO ADIGE S.A.S.                1595 offerte
+[2026-06-08 10:28:31]   [195/400] LA RETTIFICA ALTO ADIGE sas                   1512 offerte
+[2026-06-08 10:28:31]   [196/400] LARCHER GERD & CO. s.a.s.                     1595 offerte
+[2026-06-08 10:28:50]   [197/400] LEMBO ROBERTO                                 1600 offerte
+[2026-06-08 10:28:50]   [198/400] LIFE TOUR SRLAGENZIA VIAGGI                   1584 offerte
+[2026-06-08 10:29:10]   [199/400] Lafarmacia                                    1600 offerte
+[2026-06-08 10:29:29]   [200/400] Lancia                                        1600 offerte
+[2026-06-08 10:29:49]   [201/400] Lancia                                        1600 offerte
+[2026-06-08 10:30:07]   [202/400] Lanthings Store                               1600 offerte
+[2026-06-08 10:30:25]   [203/400] Lego                                          1600 offerte
+[2026-06-08 10:30:43]   [204/400] Lego                                          1600 offerte
+[2026-06-08 10:31:00]   [205/400] Lego                                          1600 offerte
+[2026-06-08 10:31:17]   [206/400] Lego                                          1600 offerte
+[2026-06-08 10:31:17]   [207/400] Lidl                                          1600 offerte
+[2026-06-08 10:31:35]   [208/400] Lumberjack GIOTTO CALZATURE                   1600 offerte
+[2026-06-08 10:31:56]   [209/400] MAC Store Bolzano                             1600 offerte
+[2026-06-08 10:32:13]   [210/400] MACRON STORE BOLZANO                          1600 offerte
+[2026-06-08 10:32:30]   [211/400] MARDI GRAS                                    1600 offerte
+[2026-06-08 10:32:47]   [212/400] MAX&Co. BOLZANO                               1600 offerte
+[2026-06-08 10:32:47]   [213/400] MCS                                           1600 offerte
+[2026-06-08 10:33:06]   [214/400] MD                                            1600 offerte
+[2026-06-08 10:33:23]   [215/400] MD                                            1600 offerte
+[2026-06-08 10:33:41]   [216/400] MD                                            1600 offerte
+[2026-06-08 10:34:13]   [217/400] MD                                            1600 offerte
+[2026-06-08 10:34:30]   [218/400] MD                                            1600 offerte
+[2026-06-08 10:34:47]   [219/400] MD Discount                                   1600 offerte
+[2026-06-08 10:35:09]   [220/400] MD Discount                                   1600 offerte
+[2026-06-08 10:35:28]   [221/400] MD Discount                                   1600 offerte
+[2026-06-08 10:35:46]   [222/400] MD Discount                                   1600 offerte
+[2026-06-08 10:36:05]   [223/400] MD Discount                                   1600 offerte
+[2026-06-08 10:36:05]   [224/400] MIXTRAVEL SRL                                 1600 offerte
+[2026-06-08 10:36:05]   [225/400] MOTO ROLAND S.R.L.                            1600 offerte
+[2026-06-08 10:36:22]   [226/400] MOTO SPEED S.A.S. DI PETER PIRCHER            1600 offerte
+[2026-06-08 10:36:40]   [227/400] MOTO SPEED SAS DI PIRCHER PETER & CO.         1600 offerte
+[2026-06-08 10:36:40]   [228/400] MOTOFFICINA BATTISTI S.A.S. DI                1598 offerte
+[2026-06-08 10:36:58]   [229/400] MOTOFFICINA BATTISTI sas                      1600 offerte
+[2026-06-08 10:37:16]   [230/400] Maisons du Monde                              1600 offerte
+[2026-06-08 10:37:16]   [231/400] Mandarina Duck                                1595 offerte
+[2026-06-08 10:37:35]   [232/400] Mango                                         1600 offerte
+[2026-06-08 10:37:52]   [233/400] Mango                                         1600 offerte
+[2026-06-08 10:38:16]   [234/400] Marina Rinaldi Bolzano                        1600 offerte
+[2026-06-08 10:38:32]   [235/400] Marka                                         1600 offerte
+[2026-06-08 10:38:50]   [236/400] Marka                                         1600 offerte
+[2026-06-08 10:39:09]   [237/400] Marka                                         1600 offerte
+[2026-06-08 10:39:27]   [238/400] Marka                                         1600 offerte
+[2026-06-08 10:39:45]   [239/400] Marka                                         1600 offerte
+[2026-06-08 10:39:45]   [240/400] Max Mara                                      1504 offerte
+[2026-06-08 10:39:45]   [241/400] MaxiZoo                                       1600 offerte
+[2026-06-08 10:40:05]   [242/400] Mazda                                         1600 offerte
+[2026-06-08 10:40:24]   [243/400] Mc Donald's                                   1600 offerte
+[2026-06-08 10:40:42]   [244/400] Mc Donald's                                   1600 offerte
+[2026-06-08 10:41:02]   [245/400] Mc Donald's                                   1600 offerte
+[2026-06-08 10:41:20]   [246/400] Mediaworld                                    1600 offerte
+[2026-06-08 10:41:40]   [247/400] Mediaworld                                    1600 offerte
+[2026-06-08 10:41:40]   [248/400] Mediaworld Italy                              1600 offerte
+[2026-06-08 10:41:40]   [249/400] Metro                                         1600 offerte
+[2026-06-08 10:41:40]   [250/400] Metro                                         1586 offerte
+[2026-06-08 10:41:58]   [251/400] MiniPoli                                      1600 offerte
+[2026-06-08 10:42:18]   [252/400] Mode Laura                                    1600 offerte
+[2026-06-08 10:42:19]   [253/400] Monsoon                                       1600 offerte
+[2026-06-08 10:42:37]   [254/400] NRG BIKE DI ALEX BOSCARO                      1600 offerte
+[2026-06-08 10:42:37]   [255/400] Napapijri                                     1512 offerte
+[2026-06-08 10:42:55]   [256/400] Naracamicie Bolzano                           1600 offerte
+[2026-06-08 10:42:55]   [257/400] Natural Look                                  1533 offerte
+[2026-06-08 10:43:15]   [258/400] Negozio CADDY'S BOLZANO                       1600 offerte
+[2026-06-08 10:43:34]   [259/400] New Alter Audio                               1600 offerte
+[2026-06-08 10:43:52]   [260/400] OLTRE                                         1600 offerte
+[2026-06-08 10:44:10]   [261/400] ORTISEI VIA REZIA 13                          1600 offerte
+[2026-06-08 10:44:30]   [262/400] Obi                                           1600 offerte
+[2026-06-08 10:44:49]   [263/400] Original Marines                              1600 offerte
+[2026-06-08 10:45:10]   [264/400] PANDORA Store c/o CC Twenty                   1600 offerte
+[2026-06-08 10:45:29]   [265/400] PERSONA BOLZANO                               1600 offerte
+[2026-06-08 10:45:29]   [266/400] PESCA 2000 s.n.c.                             1533 offerte
+[2026-06-08 10:45:47]   [267/400] PIERRE                                        1600 offerte
+[2026-06-08 10:46:07]   [268/400] PRO NATURA di HILLER RENATE                   1600 offerte
+[2026-06-08 10:46:07]   [269/400] Penny Black                                   1600 offerte
+[2026-06-08 10:46:26]   [270/400] Penny Black                                   1600 offerte
+[2026-06-08 10:46:43]   [271/400] Peugeot                                       1600 offerte
+[2026-06-08 10:46:43]   [272/400] Piazza Italia                                 1584 offerte
+[2026-06-08 10:46:43]   [273/400] Pimkie                                        1562 offerte
+[2026-06-08 10:47:08]   [274/400] Piumè                                        1600 offerte
+[2026-06-08 10:47:27]   [275/400] Poli                                          1600 offerte
+[2026-06-08 10:47:44]   [276/400] Poli                                          1600 offerte
+[2026-06-08 10:48:03]   [277/400] Poli                                          1600 offerte
+[2026-06-08 10:48:21]   [278/400] PoltroneSofà                                 1600 offerte
+[2026-06-08 10:48:40]   [279/400] Prenatal                                      1600 offerte
+[2026-06-08 10:48:40]   [280/400] Prenatal                                      1600 offerte
+[2026-06-08 10:48:58]   [281/400] Primigi                                       1600 offerte
+[2026-06-08 10:49:17]   [282/400] Primigi                                       1600 offerte
+[2026-06-08 10:49:37]   [283/400] Prink                                         1600 offerte
+[2026-06-08 10:49:55]   [284/400] Prink                                         1600 offerte
+[2026-06-08 10:50:13]   [285/400] RADIOCAR S.N.C. di Marchetti E. & Magri S.    1600 offerte
+[2026-06-08 10:50:13]   [286/400] RE-CA DI RENATO CATTELAN UTENSILMAC           1600 offerte
+[2026-06-08 10:50:32]   [287/400] RINOMOTOR'S DI PENITENTI RINO - CONCESSIONARI 1600 offerte
+[2026-06-08 10:50:51]   [288/400] RINOMOTOR'S di Penitenti Rino                 1600 offerte
+[2026-06-08 10:51:09]   [289/400] RINOMOTORS STORE                              1600 offerte
+[2026-06-08 10:51:09]   [290/400] RUZZENE MAURO & C. SAS                        1481 offerte
+[2026-06-08 10:51:09]   [291/400] Regina Bolzano                                1576 offerte
+[2026-06-08 10:51:26]   [292/400] Renault                                       1600 offerte
+[2026-06-08 10:51:45]   [293/400] Renault                                       1600 offerte
+[2026-06-08 10:52:05]   [294/400] Rinomotors store                              1600 offerte
+[2026-06-08 10:52:24]   [295/400] Rivenditore Lumberjack                        1600 offerte
+[2026-06-08 10:52:42]   [296/400] Rivenditore Lumberjack                        1600 offerte
+[2026-06-08 10:52:42]   [297/400] Rodrigo                                       1600 offerte
+[2026-06-08 10:52:42]   [298/400] SAVUTENSILI s.a.s. DI PAGANELLA S. &C.        1495 offerte
+[2026-06-08 10:52:42]   [299/400] SINERGIA SRL/BOLZANO/VIA PORTICI              1600 offerte
+[2026-06-08 10:53:02]   [300/400] SOLARIS                                       1600 offerte
+[2026-06-08 10:53:02]   [301/400] SORAM/BOLZANO/VIA G.GALILEI                   1528 offerte
+[2026-06-08 10:53:02]   [302/400] SORELLE RAMONDA                               1512 offerte
+[2026-06-08 10:53:19]   [303/400] SPORTLER SPA                                  1600 offerte
+[2026-06-08 10:53:37]   [304/400] SPORTLER SPA/AG                               1600 offerte
+[2026-06-08 10:53:56]   [305/400] Sapore di Mare                                1600 offerte
+[2026-06-08 10:54:13]   [306/400] Seat                                          1600 offerte
+[2026-06-08 10:54:29]   [307/400] Seat                                          1600 offerte
+[2026-06-08 10:54:29]   [308/400] Sephora                                       1519 offerte
+[2026-06-08 10:54:48]   [309/400] Sirene Blu                                    1600 offerte
+[2026-06-08 10:55:05]   [310/400] Sisley                                        1600 offerte
+[2026-06-08 10:55:24]   [311/400] Sisley                                        1600 offerte
+[2026-06-08 10:55:42]   [312/400] Skoda                                         1600 offerte
+[2026-06-08 10:56:02]   [313/400] Skoda                                         1600 offerte
+[2026-06-08 10:56:21]   [314/400] Sky                                           1600 offerte
+[2026-06-08 10:56:38]   [315/400] Sparkasse                                     1600 offerte
+[2026-06-08 10:56:57]   [316/400] Sparkasse                                     1600 offerte
+[2026-06-08 10:57:17]   [317/400] Sparkasse                                     1600 offerte
+[2026-06-08 10:57:35]   [318/400] Sparkasse                                     1600 offerte
+[2026-06-08 10:57:53]   [319/400] Sparkasse                                     1600 offerte
+[2026-06-08 10:58:12]   [320/400] Sparkasse                                     1600 offerte
+[2026-06-08 10:58:30]   [321/400] Sparkasse                                     1600 offerte
+[2026-06-08 10:58:48]   [322/400] Sparkasse                                     1600 offerte
+[2026-06-08 10:59:07]   [323/400] Sportler                                      1600 offerte
+[2026-06-08 10:59:07]   [324/400] Stefanel                                      1586 offerte
+[2026-06-08 10:59:26]   [325/400] Stroili Oro                                   1600 offerte
+[2026-06-08 10:59:26]   [326/400] Swatch Store                                  1481 offerte
+[2026-06-08 10:59:26]   [327/400] TECNOSALDATURA s.r.l.                         1509 offerte
+[2026-06-08 10:59:45]   [328/400] TECNOSERVICE                                  1600 offerte
+[2026-06-08 10:59:45]   [329/400] TEZENIS                                       1586 offerte
+[2026-06-08 11:00:03]   [330/400] TIGOTA'                                       1600 offerte
+[2026-06-08 11:00:21]   [331/400] TIGOTA'                                       1600 offerte
+[2026-06-08 11:00:40]   [332/400] TRU TRUSSARDI                                 1600 offerte
+[2026-06-08 11:00:57]   [333/400] TWENTY SHOPPING CENTER                        1600 offerte
+[2026-06-08 11:01:16]   [334/400] Terranova                                     1600 offerte
+[2026-06-08 11:01:36]   [335/400] Tigota                                        1600 offerte
+[2026-06-08 11:01:55]   [336/400] Tim                                           1600 offerte
+[2026-06-08 11:02:14]   [337/400] Tim                                           1600 offerte
+[2026-06-08 11:02:34]   [338/400] Timberland® - Bolzano                        1600 offerte
+[2026-06-08 11:02:50]   [339/400] Top Giochi Cartotoys                          1600 offerte
+[2026-06-08 11:03:08]   [340/400] Trony                                         1600 offerte
+[2026-06-08 11:03:08]   [341/400] Trony                                         1600 offerte
+[2026-06-08 11:03:27]   [342/400] Trony                                         1600 offerte
+[2026-06-08 11:03:27]   [343/400] Trussardi store                               1584 offerte
+[2026-06-08 11:03:50]   [344/400] Twinset Bolzano                               1600 offerte
+[2026-06-08 11:04:08]   [345/400] UNIVERSO BIMBO LA CULLA S.R.L.                1600 offerte
+[2026-06-08 11:04:27]   [346/400] Unicredit                                     1600 offerte
+[2026-06-08 11:04:44]   [347/400] Unicredit                                     1600 offerte
+[2026-06-08 11:05:03]   [348/400] Unicredit                                     1600 offerte
+[2026-06-08 11:05:23]   [349/400] Unicredit                                     1600 offerte
+[2026-06-08 11:05:42]   [350/400] Unieuro                                       1600 offerte
+[2026-06-08 11:06:02]   [351/400] Unilife                                       1600 offerte
+[2026-06-08 11:06:24]   [352/400] Unilife                                       1600 offerte
+[2026-06-08 11:06:42]   [353/400] Unilife                                       1600 offerte
+[2026-06-08 11:06:59]   [354/400] Unilife                                       1600 offerte
+[2026-06-08 11:07:23]   [355/400] Unilife                                       1600 offerte
+[2026-06-08 11:07:42]   [356/400] Unilife                                       1600 offerte
+[2026-06-08 11:08:00]   [357/400] Unilife                                       1600 offerte
+[2026-06-08 11:08:21]   [358/400] Unilife                                       1600 offerte
+[2026-06-08 11:08:38]   [359/400] Upim Gargazzone                               1600 offerte
+[2026-06-08 11:08:38]   [360/400] VESPA CENTER SRL                              1512 offerte
+[2026-06-08 11:08:38]   [361/400] VESPACENTER S.R.L.                            1514 offerte
+[2026-06-08 11:08:56]   [362/400] Valleverde                                    1600 offerte
+[2026-06-08 11:09:13]   [363/400] Vespa Center S.R.L.                           1600 offerte
+[2026-06-08 11:09:28]   [364/400] Videoelettronica Vezzu' Sas                   1600 offerte
+[2026-06-08 11:09:28]   [365/400] Vodafone Via Palermo                          1600 offerte
+[2026-06-08 11:09:47]   [366/400] Volksbank                                     1600 offerte
+[2026-06-08 11:10:05]   [367/400] Volksbank                                     1600 offerte
+[2026-06-08 11:10:23]   [368/400] Volksbank                                     1600 offerte
+[2026-06-08 11:10:40]   [369/400] Volksbank                                     1600 offerte
+[2026-06-08 11:10:59]   [370/400] Volksbank                                     1600 offerte
+[2026-06-08 11:11:16]   [371/400] Volksbank                                     1600 offerte
+[2026-06-08 11:11:35]   [372/400] Volksbank                                     1600 offerte
+[2026-06-08 11:11:53]   [373/400] Volksbank                                     1600 offerte
+[2026-06-08 11:12:11]   [374/400] Volksbank                                     1600 offerte
+[2026-06-08 11:12:28]   [375/400] Volksbank                                     1600 offerte
+[2026-06-08 11:12:45]   [376/400] Volksbank                                     1600 offerte
+[2026-06-08 11:12:45]   [377/400] Welcome Travel                                1600 offerte
+[2026-06-08 11:13:03]   [378/400] Welcome Travel                                1600 offerte
+[2026-06-08 11:13:03]   [379/400] Welcome Travel                                1548 offerte
+[2026-06-08 11:13:03]   [380/400] Welcome Travel                                1600 offerte
+[2026-06-08 11:13:25]   [381/400] Welcome Travel                                1600 offerte
+[2026-06-08 11:13:44]   [382/400] Welcome Travel                                1600 offerte
+[2026-06-08 11:14:01]   [383/400] Wheelup                                       1600 offerte
+[2026-06-08 11:14:18]   [384/400] Wheelup                                       1600 offerte
+[2026-06-08 11:14:36]   [385/400] Wurth                                         1600 offerte
+[2026-06-08 11:14:57]   [386/400] Yves Rocher                                   1600 offerte
+[2026-06-08 11:15:16]   [387/400] ZANOLINI BIKE PROFESSIONAL                    1600 offerte
+[2026-06-08 11:15:33]   [388/400] ZARA                                          1600 offerte
+[2026-06-08 11:15:49]   [389/400] ZARA                                          1600 offerte
+[2026-06-08 11:15:49]   [390/400] ZUCCHI TOURS                                  1600 offerte
+[2026-06-08 11:16:06]   [391/400] ZUCCHI TOURS SNC                              1600 offerte
+[2026-06-08 11:16:25]   [392/400] Zanolini Bike Professional Snc                1600 offerte
+[2026-06-08 11:16:25]   [393/400] Zuiki                                         1600 offerte
+[2026-06-08 11:16:44]   [394/400] Zurich                                        1600 offerte
+[2026-06-08 11:17:01]   [395/400] Zurich                                        1600 offerte
+[2026-06-08 11:17:01]   [396/400] concessionario fiat                           1600 offerte
+[2026-06-08 11:17:19]   [397/400] dm drogerie markt srl                         1600 offerte
+[2026-06-08 11:17:37]   [398/400] mediaworld                                    1600 offerte
+[2026-06-08 11:17:37]   [399/400] tuttoGIARDINO Bolzano                         1504 offerte
+[2026-06-08 11:17:54]   [400/400] wuerth                                        1600 offerte
+[2026-06-08 11:17:54] ────────────────────────────────────────────────────────────
+[2026-06-08 11:17:54] Completato in 5489.7s
+[2026-06-08 11:17:54] Store: 400 | Offerte: 633168 | Errori: 2
+[2026-06-08 11:17:54] Errori rilevati:
+[2026-06-08 11:17:54]   • Store 314852 (Aldi ): Richiesta API fallita (HTTP 200): Operation timed out after 30002 milliseconds with 46695 bytes received
+[2026-06-08 11:17:54]   • Store 355218 (Coop): Richiesta API fallita (HTTP 200): Operation timed out after 30000 milliseconds with 54595 bytes received
