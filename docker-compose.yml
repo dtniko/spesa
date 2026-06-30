@@ -17,5 +17,35 @@ services:
       timeout: 5s
       retries: 10
 
+  backend:
+    build: ./api
+    container_name: spesa_backend
+    volumes:
+      - .:/app
+    ports:
+      - "8000:8000"
+    environment:
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      DB_NAME: spesa
+      DB_USER: spesa
+      DB_PASS: spesa_secret
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    container_name: spesa_frontend
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    ports:
+      - "5555:5173"
+    environment:
+      VITE_API_TARGET: http://backend:8000
+    depends_on:
+      - backend
+
 volumes:
   postgres_data:

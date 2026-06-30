@@ -29,6 +29,51 @@ try {
         $stores    = $connector->getStoresByCity($cityId);
         echo json_encode(['success' => true, 'stores' => $stores, 'count' => count($stores)]);
 
+    } elseif ($method === 'GET' && $path === '/search') {
+        $q      = trim($_GET['q'] ?? '');
+        $cityId = (int)($_GET['city_id'] ?? 0);
+
+        if (mb_strlen($q) < 2 || !$cityId) {
+            echo json_encode(['results' => []]);
+            exit;
+        }
+
+        $db   = Database::getInstance();
+        $like = '%' . str_replace(['%', '_'], ['\\%', '\\_'], $q) . '%';
+
+        $stmt = $db->prepare("
+            SELECT id, title, price, images_path, image, brand_name, category_name
+            FROM (
+                SELECT DISTINCT ON (LOWER(o.title))
+                    o.id, o.title, o.price::TEXT, o.images_path, o.image,
+                    b.name AS brand_name,
+                    c.name AS category_name
+                FROM   offers o
+                LEFT JOIN brands     b ON b.id = o.brand_id
+                LEFT JOIN categories c ON c.id = o.category_id
+                WHERE  o.store_id IN (SELECT id FROM stores WHERE city_id = ?)
+                  AND  (o.title ILIKE ? OR o.brand_id IN (SELECT id FROM brands WHERE name ILIKE ?))
+                  AND  (o.state IS NULL OR o.state != 'expired')
+                  AND  (o.expiration_date IS NULL OR o.expiration_date >= CURRENT_DATE)
+                ORDER  BY LOWER(o.title), o.price ASC NULLS LAST
+            ) t
+            ORDER BY t.category_name ASC NULLS LAST, t.price::NUMERIC ASC NULLS LAST
+            LIMIT  12
+        ");
+        $stmt->execute([$cityId, $like, $like]);
+        $rows = $stmt->fetchAll();
+
+        echo json_encode(['results' => $rows]);
+
+    } elseif ($method === 'POST' && $path === '/sync') {
+        $script = 'php ' . escapeshellarg(__DIR__ . '/sync.php');
+        exec("$script --city=691 --force --grocery-only > /tmp/spesa_sync.log 2>&1 &");
+
+        echo json_encode([
+            'success' => true,
+            'message' => 'Sincronizzazione avviata in background.',
+        ]);
+
     } elseif ($method === 'POST' && $path === '/compare') {
         $body      = json_decode(file_get_contents('php://input'), true) ?? [];
         $cityId    = (int)($body['city_id'] ?? 691);
@@ -56,9 +101,13 @@ try {
             $unmatched = [];
 
             foreach ($items as $item) {
-                $best = findBestOffer($item, $activeOffers);
-                if ($best !== null) {
-                    $matched[] = ['item' => $item, 'offer' => $best];
+                if (preg_match('/^\[(.+)\]$/', $item, $m)) {
+                    $top = findTopForCategory($m[1], $activeOffers, 5);
+                } else {
+                    $top = findTopOffers($item, $activeOffers, 5);
+                }
+                if (!empty($top)) {
+                    $matched[] = ['item' => $item, 'offer' => $top[0], 'candidates' => array_slice($top, 1)];
                 } else {
                     $unmatched[] = $item;
                 }
@@ -171,20 +220,40 @@ function matchScore(string $searchTerm, array $offer): float {
 }
 
 function findBestOffer(string $item, array $offers): ?array {
-    $best      = null;
-    $bestScore = 0.5; // soglia minima
-    $bestPrice = PHP_FLOAT_MAX;
+    $top = findTopOffers($item, $offers, 1);
+    return $top[0] ?? null;
+}
+
+function findTopForCategory(string $categoryName, array $offers, int $limit = 5): array {
+    $norm = normalizeText($categoryName);
+    $candidates = array_filter($offers, function ($offer) use ($norm) {
+        $offerCat = normalizeText($offer['category']['name'] ?? '');
+        return $offerCat === $norm
+            || str_starts_with($offerCat, $norm)
+            || str_starts_with($norm, $offerCat);
+    });
+
+    usort($candidates, fn($a, $b) =>
+        ($a['price'] ?? PHP_FLOAT_MAX) <=> ($b['price'] ?? PHP_FLOAT_MAX)
+    );
+
+    return array_slice(array_values($candidates), 0, $limit);
+}
+
+function findTopOffers(string $item, array $offers, int $limit = 5): array {
+    $candidates = [];
 
     foreach ($offers as $offer) {
         $score = matchScore($item, $offer);
-        $price = (float)($offer['price'] ?? PHP_FLOAT_MAX);
-
-        if ($score > $bestScore || ($score >= $bestScore && $price < $bestPrice)) {
-            $bestScore = $score;
-            $bestPrice = $price;
-            $best      = array_merge($offer, ['_score' => round($score, 2)]);
+        if ($score >= 0.5) {
+            $candidates[] = array_merge($offer, ['_score' => round($score, 2)]);
         }
     }
 
-    return $best;
+    usort($candidates, function ($a, $b) {
+        if ($a['_score'] !== $b['_score']) return $b['_score'] <=> $a['_score'];
+        return ($a['price'] ?? PHP_FLOAT_MAX) <=> ($b['price'] ?? PHP_FLOAT_MAX);
+    });
+
+    return array_slice($candidates, 0, $limit);
 }

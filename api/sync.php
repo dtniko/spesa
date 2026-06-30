@@ -29,7 +29,51 @@ function abort(string $msg, int $code = 2): never {
 
 // ── Help ─────────────────────────────────────────────────────────────────────
 
-$opts = getopt('', ['city:', 'force', 'max-stores:', 'help']);
+// Pattern regex per identificare supermercati alimentari.
+// Usano \b (word boundary) per evitare falsi positivi (es. "spar" ≠ "sparkasse").
+const GROCERY_PATTERNS = [
+    '/\bspar\b/',           // Spar (non Sparkasse)
+    '/\beurospar\b/',
+    '/\bdespar\b/',
+    '/\binterspar\b/',
+    '/\blidl\b/',
+    '/\baldi\b/',           // Aldi (non Rinaldi, Grimaldi…)
+    '/\beurospin\b/',
+    '/\bpenny\s+market\b/', // Penny Market (non Penny Black)
+    '/\bconad\b/',
+    '/\bcoop\b/',
+    '/\bipercoop\b/',
+    '/\bunicoop\b/',
+    '/\besselunga\b/',
+    '/\bcarrefour\b/',
+    '/\bauchan\b/',
+    '/\bbennet\b/',
+    '/\bpam\b/',
+    '/\biperal\b/',
+    '/\bsigma\b/',
+    '/\bsimply\b/',
+    '/\bfamila\b/',
+    '/\bmigross\b/',
+    '/\bnaturasì\b/',
+    '/\bnaturasi\b/',
+    '/\bprix\b/',
+    '/\bmpreis\b/',
+    '/\btodis\b/',
+    '/\btuodì\b/',
+    '/\btuodi\b/',
+    '/\bmd\s+super/i',
+    '/supermercato/i',
+    '/\balimentari\b/i',
+];
+
+function isGroceryStore(string $name): bool {
+    foreach (GROCERY_PATTERNS as $pattern) {
+        if (preg_match($pattern, mb_strtolower($name))) return true;
+    }
+    return false;
+}
+
+$opts = getopt('', ['city:', 'force', 'max-stores:', 'grocery-only', 'help']);
 
 if (isset($opts['help'])) {
     echo <<<HELP
@@ -40,18 +84,19 @@ Uso:  php api/sync.php [opzioni]
 Opzioni:
   --city=NOME_O_ID[,...]  Città (nome o ID). Default: 691 (Bolzano)
   --force                 Ignora il TTL e forza il refresh da API
+  --grocery-only          Sincronizza solo i supermercati alimentari
   --max-stores=N          Limita il numero di store per città (utile per test)
   --help                  Mostra questo messaggio
 
 Esempi:
   php api/sync.php
-  php api/sync.php --city=Bolzano
-  php api/sync.php --city=Bolzano --force
+  php api/sync.php --city=Bolzano --grocery-only
+  php api/sync.php --city=Bolzano --force --grocery-only
   php api/sync.php --city=Bolzano,Milano,Roma --max-stores=50
   php api/sync.php --city=691,234
 
 Cron (ogni 6 ore):
-  0 */6 * * * cd /var/www/spesa && php api/sync.php --city=Bolzano >> storage/logs/sync.log 2>&1
+  0 */6 * * * cd /var/www/spesa && php api/sync.php --city=Bolzano --grocery-only >> storage/logs/sync.log 2>&1
 
 HELP;
     exit(0);
@@ -68,8 +113,9 @@ try {
 
 // ── Risoluzione città (nome → ID) ────────────────────────────────────────────
 
-$force     = isset($opts['force']);
-$maxStores = isset($opts['max-stores']) ? (int)$opts['max-stores'] : PHP_INT_MAX;
+$force       = isset($opts['force']);
+$groceryOnly = isset($opts['grocery-only']);
+$maxStores   = isset($opts['max-stores']) ? (int)$opts['max-stores'] : PHP_INT_MAX;
 $cityArgs  = array_map('trim', explode(',', $opts['city'] ?? '691'));
 
 $cities = []; // [['id' => int, 'name' => string], ...]
@@ -118,7 +164,8 @@ $errors      = [];
 
 $cityLabels = array_map(fn($c) => "{$c['name']} (ID {$c['id']})", $cities);
 out('SpesaSmart sync avviato');
-out('Città: ' . implode(', ', $cityLabels) . ($force ? ' [--force]' : ''));
+$flags = array_filter(['--force' => $force, '--grocery-only' => $groceryOnly], fn($v) => $v);
+out('Città: ' . implode(', ', $cityLabels) . ($flags ? ' [' . implode(' ', array_keys($flags)) . ']' : ''));
 out(str_repeat('─', 60));
 
 foreach ($cities as $city) {
@@ -148,6 +195,12 @@ foreach ($cities as $city) {
         $errors[] = "[{$cityName}] {$msg}";
         out("  [ERRORE] {$msg}");
         continue;
+    }
+
+    if ($groceryOnly) {
+        $before = count($stores);
+        $stores = array_values(array_filter($stores, fn($s) => isGroceryStore($s['name'])));
+        out(sprintf('  Filtro grocery: %d → %d store', $before, count($stores)));
     }
 
     $stores       = array_slice($stores, 0, $maxStores);
